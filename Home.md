@@ -29,7 +29,7 @@ To find out, whether the PC is running or turned off, we can use the "PWREN#" pi
 
 **If you use an Arduino board without the FT232RL or don't need this feature, just brige Pin 12 of the Arduino board to ground using some protection resistor.**
 
-### Backlight brighness feature
+### Backlight brightness feature
 
 To be able to PWM control the backlight brightness, you have to route the **negative** connection of your backlight through an transistor, which is capable to drive the backlight current. I've used the **PN 2222A** transistor for my LCD's. It is able to drive backlights with up to 600mA of current.
 
