@@ -46,3 +46,17 @@ To connect the corresponding pins, you have to find a datasheet for your individ
 
 The following image shows how my LCD had to be wired. This does not have to be valid for your module:
 [[/images/lcd-wiring.jpg]]
+
+## Finished LCD
+
+To finish up my LCD, I've 3D-printed a case. In the back, I've added an USB-B socket which is soldered to a small piece of USB cable to connect to the Arduino board.
+
+[[/images/case-open.jpg]]
+
+After closing the case, I only have the single USB socket in the back for both, power and data.
+
+[[/images/case-closed.jpg]]
+
+And here a view from the front.
+
+[[/images/lcd-front.jpg]]
