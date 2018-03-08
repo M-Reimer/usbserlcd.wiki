@@ -8,9 +8,9 @@ In the following, you'll find some overview about the project and some build ins
 
 It is strongly recommended, that you get an Arduino Nano board which is equipped with the FT232RL USB to serial converter chip. The firmware uses a feature of this chip to detect if the PC is shut down. This way it is no problem if your PC is shut down but the USB port still has power. The LCD will still "shut down", meaning the backlight is turned off and the LCD is cleared.
 
-Examples for such an Arduino board:
-https://www.ebay.de/itm/271513578559
-https://www.ebay.de/itm/311930918532
+Examples for such an Arduino board:\
+https://www.ebay.de/itm/271513578559\
+https://www.ebay.de/itm/311930918532\
 https://www.amazon.de/dp/B072XTKKVR/
 
 Just be sure you don't get one with the CH340 chipset. It will work for most features but PC shutdown will not be detected.
