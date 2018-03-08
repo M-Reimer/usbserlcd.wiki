@@ -25,7 +25,7 @@ This firmware only works with LCDs based on an T6963C compatible chipset. It als
 
 To find out, whether the PC is running or turned off, we can use the "PWREN#" pin on the FT232RL chip. To be able to use this information, we have to wire this pin to an input of the Arduino board. It is recommended to use a protection resistor to do that. I've used 1k ohm but similar values will also work. The following photo shows the finished mod (Pin 14 of FT232RL briged to Pin 12 of Arduino).
 
-![](https://github.com/M-Reimer/usbserlcd/blob/master/images/arduino-ftdi-mod.jpg)
+[[/images/arduino-ftdi-mod.jpg]]
 
 **If you use an Arduino board without the FT232RL or don't need this feature, just brige Pin 12 of the Arduino board to ground using some protection resistor.**
 
@@ -45,4 +45,4 @@ https://github.com/M-Reimer/usbserlcd/blob/master/config.h
 To connect the corresponding pins, you have to find a datasheet for your individual LCD board.
 
 The following image shows how my LCD had to be wired. This does not have to be valid for your module:
-![](https://github.com/M-Reimer/usbserlcd/blob/master/images/lcd-wiring.jpg)
+[[/images/lcd-wiring.jpg]]
