@@ -33,9 +33,9 @@ To find out, whether the PC is running or turned off, we can use the "PWREN#" pi
 
 To be able to PWM control the backlight brightness, you have to route the **negative** connection of your backlight through an transistor, which is capable to drive the backlight current. I've used the **PN 2222A** transistor for my LCD's. It is able to drive backlights with up to 600mA of current.
 
-The correct wiring for this transistor is:
-Base: Connected to Arduino pin 9 **via 1k resistor!**
-Collector: Connect to minus terminal of backlight
+The correct wiring for this transistor is:  
+Base: Connected to Arduino pin 9 **via 1k resistor!**  
+Collector: Connect to minus terminal of backlight  
 Emitter: Connect to GND
 
 ### Wire up the LCD module
