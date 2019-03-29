@@ -37,7 +37,7 @@ To find out, whether the PC is running or turned off, we can use the "PWREN#" pi
 
 [[/images/arduino-ftdi-mod.jpg]]
 
-**If you use an non Pro-Micro Arduino board without the FT232RL or don't need this feature, just brige Pin 12 of the Arduino board to ground using some protection resistor.**
+**If you use a non Pro-Micro Arduino board without the FT232RL or don't need this feature, just brige Pin 12 of the Arduino board to ground using some protection resistor.**
 
 ### Backlight brightness feature
 
